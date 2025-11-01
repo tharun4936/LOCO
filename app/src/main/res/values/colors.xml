@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="colorPrimary">#1C719E</color>
+  <color name="colorPrimaryDark">#2214CFE9</color>
+  <color name="colorAccent">#A3000000</color>
+  <color name="colorReminderFill">#8B81D4FA</color>
+  <color name="gpscolor">#000000</color>
+  <!--<drawable name="white">#ffffff </drawable> -->
+</resources>
